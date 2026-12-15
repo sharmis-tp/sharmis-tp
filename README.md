@@ -2,11 +2,6 @@
 
 ### Senior Rust Engineer · AI/ML Infrastructure
 
-**The systems layer under machine learning: training libraries, checkpoints, agent orchestration, LLM observability and developer tooling.**
-
-<a href="https://github.com/sharmis-tp?tab=followers"><img src="https://img.shields.io/github/followers/sharmis-tp?style=flat-square&label=followers&color=CE422B" alt="followers" /></a>
-<a href="mailto:sharmis.tp@gmail.com"><img src="https://img.shields.io/badge/email-sharmis.tp%40gmail.com-24292F?style=flat-square&logo=gmail&logoColor=white" alt="email" /></a>
-
 </div>
 
 ---
