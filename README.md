@@ -22,7 +22,7 @@
 
 ## `whoami`
 
-I've been building software since 2018, most of it in **Rust**: async services, FFI, memory allocators and protocol code that has to stay correct under load.
+I build software mostly in **Rust**: async services, FFI, memory allocators and protocol code that has to stay correct under load.
 
 Today I work where that background matters most in AI: **the infrastructure that models and agents run on.** That means numerical correctness in training code, checkpoints that survive a crash, evaluation scores you can trust, and traces that tell you why an agent did what it did.
 
@@ -48,7 +48,7 @@ All links go to my own pull requests. **65+ merged across 40+ repositories.**
 
 | Project | Contribution | Status |
 | :--- | :--- | :---: |
-| [**runvil-plugin-web**](https://github.com/cppalliance/runvil-plugin-web): web fetch tool for LLM agents (Rust) | [Refuse IPv6 outside 2000::/3 and overlong URLs](https://github.com/cppalliance/runvil-plugin-web/pull/3) · [Fall back to the whole page when the article is a small part of it](https://github.com/cppalliance/runvil-plugin-web/pull/8) · [Pin fetch output with golden tests](https://github.com/cppalliance/runvil-plugin-web/pull/6) · [Patch RUSTSEC-2026-0592](https://github.com/cppalliance/runvil-plugin-web/pull/4) | merged |
+| [**runvil-plugin-web**](https://github.com/cppalliance/runvil-plugin-web): web fetch tool for LLM agents (Rust) | [Refuse IPv6 outside 2000::/3 and overlong URLs](https://github.com/cppalliance/runvil-plugin-web/pull/3) · [Fall back to the whole page when the article is a small part of it](https://github.com/cppalliance/runvil-plugin-web/pull/8) · [Pin fetch output with golden tests](https://github.com/cppalliance/runvil-plugin-web/pull/6) · [Patch a url crate security advisory](https://github.com/cppalliance/runvil-plugin-web/pull/4) | merged |
 | | [Default max_chars to a tenth of the model's context window](https://github.com/cppalliance/runvil-plugin-web/pull/18) · [Refuse pages that nest too deeply instead of overflowing the stack](https://github.com/cppalliance/runvil-plugin-web/pull/19) | in review |
 | [**readabilityrs**](https://github.com/theiskaa/readabilityrs): article extraction in Rust | [Match unclosed void elements to avoid quadratic time](https://github.com/theiskaa/readabilityrs/pull/27) | merged |
 | [**FastNN**](https://github.com/CanReader/FastNN): neural-network library in Rust + CUDA | [Stream safetensors save through BufWriter](https://github.com/CanReader/FastNN/pull/82) · [Reject zero-length sequences in LSTM/GRU](https://github.com/CanReader/FastNN/pull/78) · [Assert fan_in > 0 in Kaiming/Xavier init](https://github.com/CanReader/FastNN/pull/77) · [Atomic checkpoint writes](https://github.com/CanReader/FastNN/pull/74) · [Verify MNIST download integrity](https://github.com/CanReader/FastNN/pull/72) | merged |
