@@ -4,17 +4,8 @@
 
 **The systems layer under machine learning: training libraries, checkpoints, agent orchestration, LLM observability and developer tooling.**
 
-<p>
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
-</p>
-
 <a href="https://github.com/sharmis-tp?tab=followers"><img src="https://img.shields.io/github/followers/sharmis-tp?style=flat-square&label=followers&color=CE422B" alt="followers" /></a>
 <a href="mailto:sharmis.tp@gmail.com"><img src="https://img.shields.io/badge/email-sharmis.tp%40gmail.com-24292F?style=flat-square&logo=gmail&logoColor=white" alt="email" /></a>
-<img src="https://img.shields.io/badge/open_to-remote_work_(US_timezones)-2ea44f?style=flat-square" alt="open to remote work" />
 
 </div>
 
