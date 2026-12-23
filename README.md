@@ -6,6 +6,16 @@ Today I work where that background matters most in AI: **the infrastructure that
 
 > Models are only as reliable as the systems that train, evaluate and serve them.
 
+## Projects
+
+| Project | What it is | How it is tested |
+| --- | --- | --- |
+| [agent-runtime](https://github.com/sharmis-tp/agent-runtime) | Runtime for LLM agents with crash recovery, exact replay, cost budgets and evaluation. | A run is crashed after every recorded event, then resumed, and its side effects are counted. |
+| [rust-kv](https://github.com/sharmis-tp/rust-kv) | Persistent key-value store: LSM tree, write-ahead log, compaction and range queries. | Power is cut after every I/O operation on a simulated disk, then recovery is checked. |
+| [smalloc](https://github.com/sharmis-tp/smalloc) | Small `no_std` memory allocator, designed for Solana programs. | Random operations on five heap layouts, plus Miri for undefined behaviour. |
+
+Each repository has decision records covering the alternatives I considered and why I turned them down.
+
 ## Selected merged PRs in Rust projects
 
 | Project | Contribution |
