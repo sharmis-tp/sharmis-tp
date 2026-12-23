@@ -1,4 +1,4 @@
-# Staff Rust Developer
+# Staff Software Engineer | Rust & Systems Infrastructurer
 
 I build software mostly in **Rust**: async services, FFI, memory allocators and protocol code that has to stay correct under load.
 
